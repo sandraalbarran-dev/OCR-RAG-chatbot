@@ -29,8 +29,8 @@ These can be installed using: `pip install -r requirements.txt`
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/vishisht245/PDF-RAG-Chatbot.git
-    cd PDF-RAG-Chatbot
+    git clone https://github.com/legenddev-star/OCR-RAG-chatbot.git
+    cd OCR-RAG-chatbot
     ```
 
 2.  **Create a virtual environment (recommended):**
